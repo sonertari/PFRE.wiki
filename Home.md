@@ -1,4 +1,4 @@
-## Here are the first couple of screenshots of PFRE:
+## Here are a couple of screenshots of PFRE:
 
 ![Rules](https://github.com/sonertari/PFRE/blob/master/screenshots/PfreRules.png)
 
